@@ -368,4 +368,5 @@ For support and questions:
 
 ---
 
-**DelightEvents & Décor** - Making event booking simple and efficient! 🎉 
+**DelightEvents & Décor** - Making event booking simple and efficient! 🎉 #   E v e n t - m a n a g e m e n t  
+ 
